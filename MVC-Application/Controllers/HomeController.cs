@@ -10,10 +10,10 @@ namespace MVC_Application.Controllers
         {
             StudentModel student = new StudentModel();
             student.ID = 1;
-            student.FirstName = "JP";
-            student.MiddleName = "Castillo";
-            student.LastName = "Soliven";
-            student.Address = "Pasig City";
+            student.FirstName = "Sir Eugene";
+            student.MiddleName = "Andrew";
+            student.LastName = "Bato";
+            student.Address = "Sta. Mesa";
 
             return View(student);
         }
