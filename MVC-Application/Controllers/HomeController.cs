@@ -54,18 +54,6 @@ namespace MVC_Application.Controllers
 
             return View(student);
         }
-        public IActionResult james()
-        {
-            StudentModel student = new StudentModel();
-            student.ID = 2;
-            student.FirstName = "James Paul";
-            student.MiddleName = "Castillo";
-            student.LastName = "Soliven";
-            student.Address = "Pasig City";
-
-            return View(student);
-        }
-
         public IActionResult James()
         {
             James james = new James();
