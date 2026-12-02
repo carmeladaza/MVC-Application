@@ -10,6 +10,11 @@ namespace MVC_Application.Controllers
         {
             StudentModel student = new StudentModel();
             student.ID = 1;
+            student.FirstName = "JP";
+            student.MiddleName = "C";
+            student.LastName = "Soliven";
+            student.Address = " Pasig City";
+
             student.FirstName = "Sir Eugene";
             student.MiddleName = "Andrew";
             student.LastName = "Bato";
@@ -61,6 +66,20 @@ namespace MVC_Application.Controllers
             return View(student);
         }
 
+        public IActionResult James()
+        {
+            James james = new James();
+            james.ID = 1;
+            james.FirstName = "James Paul";
+            james.MiddleName = "Castillo";
+            james.LastName = "Soliven";
+            james.Address = "Pasig City";
+            james.Age = "19";
+            james.School = "Polytechnic University of the Philippines";
+
+            return View(james);
+        }
+
         [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
         public IActionResult Error()
         {
@@ -68,3 +87,4 @@ namespace MVC_Application.Controllers
         }
     }
 }
+
