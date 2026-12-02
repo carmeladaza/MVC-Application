@@ -10,17 +10,32 @@ namespace MVC_Application.Controllers
         {
             StudentModel student = new StudentModel();
             student.ID = 1;
-            student.FirstName = "JP";
-            student.MiddleName = "Castillo";
-            student.LastName = "Soliven";
-            student.Address = "Pasig City";
+            student.FirstName = "Sir Eugene";
+            student.MiddleName = "Andrew";
+            student.LastName = "Bato";
+            student.Address = "Sta. Mesa";
 
             return View(student);
         }
 
-        public IActionResult Privacy()
+            
+            public IActionResult Privacy()
         {
             return View();
+        }
+        public IActionResult Xigrid()
+        {
+            Xigrid xigrid = new Xigrid();
+         
+            xigrid.FirstName = "Xigrid Micah";
+            xigrid.MiddleName = "Gianan";
+            xigrid.LastName = "Caharian";
+            xigrid.Address = "Deparo, Caloocan City";
+            xigrid.Age = "20";
+            xigrid.School = "Polytechnic University of the Philippines";
+            xigrid.Music = "I love music";
+
+            return View(xigrid);
         }
 
         public IActionResult carmela()
