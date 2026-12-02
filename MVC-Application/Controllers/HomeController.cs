@@ -15,13 +15,55 @@ namespace MVC_Application.Controllers
             student.LastName = "Soliven";
             student.Address = " Pasig City";
 
+            student.FirstName = "Sir Eugene";
+            student.MiddleName = "Andrew";
+            student.LastName = "Bato";
+            student.Address = "Sta. Mesa";
 
             return View(student);
         }
 
-        public IActionResult Privacy()
+            
+            public IActionResult Privacy()
         {
             return View();
+        }
+        public IActionResult Xigrid()
+        {
+            Xigrid xigrid = new Xigrid();
+         
+            xigrid.FirstName = "Xigrid Micah";
+            xigrid.MiddleName = "Gianan";
+            xigrid.LastName = "Caharian";
+            xigrid.Address = "Deparo, Caloocan City";
+            xigrid.Age = "20";
+            xigrid.School = "Polytechnic University of the Philippines";
+            xigrid.Music = "I love music";
+
+            return View(xigrid);
+        }
+
+        public IActionResult carmela()
+        {
+            StudentModel student = new StudentModel();
+            student.ID = 1;
+            student.FirstName = "Carmela";
+            student.MiddleName = "Pestilos";
+            student.LastName = "Daza";
+            student.Address = "Quezon City";
+
+            return View(student);
+        }
+        public IActionResult james()
+        {
+            StudentModel student = new StudentModel();
+            student.ID = 2;
+            student.FirstName = "James Paul";
+            student.MiddleName = "Castillo";
+            student.LastName = "Soliven";
+            student.Address = "Pasig City";
+
+            return View(student);
         }
 
         public IActionResult James()
